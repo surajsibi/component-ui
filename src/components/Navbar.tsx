@@ -21,7 +21,7 @@ export default function Navbar() {
 
   return (
     <>
-      <header className="bg-gray-900 sticky top-0 z-50 w-full border-b border-gray-800 py-3">
+      <header className="bg-gray-900 sticky top-0 z-50 content-center  border-b h-18  w-full border-red-800 py-3">
         <div className="px-6 flex items-center justify-between gap-4 max-w-7xl mx-auto">
           <div className="flex items-center gap-8 flex-1">
             <Link 

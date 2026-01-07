@@ -1,5 +1,8 @@
-import Image from "next/image";
+import Sidebar from "@/components/Sidebar";
 
 export default function Home() {
-  return <div className="h-screen"></div>;
+  return <div className="ml-64">
+    <Sidebar />
+    hello
+  </div>;
 }
